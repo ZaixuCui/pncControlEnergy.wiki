@@ -22,10 +22,14 @@ Matlab codes to calculate the control energy. Frontoparietal system activation, 
    <br>&emsp; ```Finally, a 949*232 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
 2. EnergyCal_All0Ini_TargetFP_NullNetworks.m
    <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution. We Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/). The script for generating null networks is in folder 'NullNetworks'.  ```
-3. EnergyCal_All0Ini_TargetFPShuffled.m
-   <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes randomly. We repeated 100 times.```
-4. EnergyCal_All0Ini_TargetMotor.m: 
+3. EnergyCal_All0Ini_TargetMotor.m: 
    <br>&emsp; ```Motor system activation was used as target state here.```
+4. EnergyCal_InitialRandNoise_TargetFP.m
+   <br>&emsp; ```Compared to script 1, here we created initial state with noise added. The value of fronto-parietal regions is Gaussian with a mean value of 0 and a standard deviation of 0.1. We repeated 100 times.```
+5. EnergyCal_All0Ini_TargetFPRandNoise.m
+   <br>&emsp; ```Compared to script 1, here we created target state with noise added. The value of fronto-parietal regions is Gaussian with a mean value of 1 and a standard deviation of 0.1. We repeated 100 times.```
+6. EnergyCal_All0Ini_TargetFP_ControlFP.m
+   <br>&emsp; ```Compared to script 1, here the control set only included regions in fronto-parietal system.```
 
 ### 5th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
