@@ -44,10 +44,23 @@ Extracting the regional nodal connectivity strength and total network strength o
 2. Cognition effects of control energy to activate frontoparietal system. We controlled the age here. 
 <br>&emsp; ```We expect subjects with better executive function performance need less control energy to activate frontoparietal system. ```
 
-### 8th_MediationAnalysis
-Having identified a significant relationship between control energy in the bilateral middle cingulate cortex and both age and executive function, we conducted mediation analyses to investigate the extent to which control energy accounted for the association between age and executive function. 
+### 8th_PredictAge
+Individualized prediction of brain maturity using the pattern of whole-brain control energy.
+1. 1st_EnergyAgeCognition_SaveMat.R:
+<br>&emsp; ```Extracting energy, demographics, and total network strength, etc. for prediction analysis.```
+2. 2nd_AgePrediction_Energy_2Fold.py
+<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, 2-fold cross-validation/split-half was used here. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
+<br>&emsp; ```We applied permutation testing (i.e., 1,000 times) to evaluate the significance of the prediction accuracy.```
+3. 3th_Prediction_Specificity_Sig.m
+<br>&emsp; ```Calculating the significance of the prediction accuracy based on the results of permutation testing. We controlled the covariates while calculating the correlation between actual and predicted scores.```
+4. 5th_Weight_AllSubjects.py
+<br>&emsp; ```Using all subjects to calculate a contribution map of prediction.```
+5. 6th_AgePrediction_Energy_2Fold_RandomCV.py
+<br>&emsp; ```Validate the prediction using random split half, which was repeated 100 times and then averaged.```
+6. 7th_Prediction_Specificity_Sig_RandomCV.m
+<br>&emsp; ```Calculating the correlation and MAE between actual and predicted scores for Random CV.```
 
-### 9th_AgeEffects_Validation
+### 9th_AgeEffectsPrediction_Validation
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
@@ -59,22 +72,6 @@ Having identified a significant relationship between control energy in the bilat
 <br>&emsp; ```Test whether the age effects exist after controlling modularity Q index.```
 5. 7th_Energy_AgeEffects_TargetMotor.R
 <br>&emsp; ```Age effects of control energy to reach the motor system activation.```
-
-### 10th_PredictAge
-Individualized prediction of brain maturity using the pattern of whole-brain control energy.
-1. 1st_EnergyAgeCognition_SaveMat.R:
-<br>&emsp; ```Extracting energy, demographics, and total network strength for prediction analysis.```
-2. 2nd_AgePrediction_Energy_2Fold.py
-<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, 2-fold cross-validation/split-half was used here. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
-<br>&emsp; ```We applied permutation testing (i.e., 1,000 times) to evaluate the significance of the prediction accuracy.```
-3. 3th_Prediction_Specificity_Sig.m
-<br>&emsp; ```Calculating the significance of the prediction accuracy based on the results of permutation testing. We controlled the covariates while calculating the correlation between actual and predicted scores.```
-4. 4th_Weight_AllSubjects.py
-<br>&emsp; ```Using all subjects to calculate a contribution map of prediction.```
-5. 5th_AgePrediction_Energy_2Fold_RandomCV.py
-<br>&emsp; ```Validate the prediction using random split half, which was repeated 100 times and then averaged.```
-6. 6th_Prediction_Specificity_Sig_RandomCV.m
-<br>&emsp; ```Calculating the correlation and MAE between actual and predicted scores for Random CV.```
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
