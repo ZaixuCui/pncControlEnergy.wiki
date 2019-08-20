@@ -16,9 +16,9 @@ Copying probabilistic matrices and removing the 192th region (i.e., lateraloccip
 <br>&emsp; ```We extracted the demographics, total brain volume, head motion during diffusion scanning and executive function performance.``` 
 
 ### 4rd_Energy_Calculation: 
-Matlab codes to calculate the control energy. Frontoparietal system activation, which was specified a priori (Yeo et al., 2011, J Neurophysioi), was used as all subjects' target state. Connection probabilistic matrices based on FSL's probabilistic tractography were used, which allowed us to model up to two crossing fibers per voxel compared to tensor-based deterministic approaches (Behrens et al., Nature Neuroscience, 2003; Behrens et al., NeuroImage, 2007; Graham et al., NeuroImage, 2018; Gong et al., Cerebral Cortex, 2009). 
+Matlab codes to calculate the control energy. Fronto-parietal system activation, which was specified a priori (Yeo et al., 2011, J Neurophysioi), was used as all subjects' target state. Connection probabilistic matrices based on FSL's probabilistic tractography were used, which allowed us to model up to two crossing fibers per voxel compared to tensor-based deterministic approaches (Behrens et al., Nature Neuroscience, 2003; Behrens et al., NeuroImage, 2007; Graham et al., NeuroImage, 2018; Gong et al., Cerebral Cortex, 2009). 
 1. EnergyCal_All0Ini_TargetFP.m 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: frontoparietal activation. ```
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: fronto-parietal activation. ```
    <br>&emsp; ```Finally, a 949*232 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
 2. EnergyCal_All0Ini_TargetFP_NullNetworks.m
    <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution. We Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/). The script for generating null networks is in folder 'NullNetworks'.  ```
@@ -39,10 +39,10 @@ Comparing the control energy with real networks to those obtained from the corre
 Extracting the regional nodal connectivity strength and total network strength of the probabilistic network.
 
 ### 7th_Energy_AgeCognitionEffects.R
-1. Age effects of control energy to activate frontoparietal system at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+1. Age effects of control energy to activate fronto-parietal system at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 <br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition decreases with development. ```
-2. Cognition effects of control energy to activate frontoparietal system. We controlled the age here. 
-<br>&emsp; ```We expect subjects with better executive function performance need less control energy to activate frontoparietal system. ```
+2. Cognition effects of control energy to activate fronto-parietal system. We controlled for the age here. 
+<br>&emsp; ```We expect subjects with better executive function performance need less control energy to activate fronto-parietal system. ```
 
 ### 8th_PredictAge
 Individualized prediction of brain maturity using the pattern of whole-brain control energy.
@@ -61,7 +61,7 @@ Individualized prediction of brain maturity using the pattern of whole-brain con
 <br>&emsp; ```Calculating the correlation and MAE between actual and predicted scores for Random CV.```
 
 ### 9th_AgeEffectsPrediction_Validation
-#### Controlling confounding factors
+#### Controlling for confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
 2. 2nd_Energy_Effects_InitialRandNoise.R
