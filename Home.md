@@ -35,8 +35,8 @@ Matlab codes to calculate the control energy. Frontoparietal system activation, 
 Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
 <br>&emsp; ```We hypothesized that the real brain network need less energy compared to the null network, because of the optimised topological structure.```
 
-### 6th_Extract_WholeBrainStrength.m
-Extracting the total connection strength (i.e., the sum of all connection values) of probabilistic network, which was used as covariate in the statistical analysis. 
+### 6th_NetworkStrength.m
+Extracting the regional nodal connectivity strength and total network strength of the probabilistic network.
 
 ### 7th_Energy_AgeCognitionEffects.R
 1. Age effects of control energy to activate frontoparietal system at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
