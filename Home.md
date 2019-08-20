@@ -64,14 +64,22 @@ Individualized prediction of brain maturity using the pattern of whole-brain con
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
-2. 2nd_Energy_Effects_ShuffledTarget.R
-<br>&emsp; ```Test whether the age effects exist after shuffling the target state across the nodes, to demonstrate the age effects of energy were specific to frontoparietal activation target state.```
-3. 4th_Energy_Effects_RegressModCon.R
-<br>&emsp; ```Test whether the age effects exist after controlling modal controllability.```
-4. 6th_Energy_Effects_RegressModularity.R
-<br>&emsp; ```Test whether the age effects exist after controlling modularity Q index.```
-5. 7th_Energy_AgeEffects_TargetMotor.R
+2. 2nd_Energy_Effects_InitialRandNoise.R
+<br>&emsp; ```Test whether the age effects exist for a range of different initial baseline states.```
+3. 3rd_Energy_Effects_TargetRandNoise.R
+<br>&emsp; ```Test whether the age effects exist for a range of different FP activation target states.```
+4. 4th_RegressModCon
+<br>&emsp; ```Test whether the age effects and brain maturity prediction results exist after controlling for modal controllability.```
+5. 5th_RegressModularity
+<br>&emsp; ```Test whether the age effects exist after controlling for modularity Q index.```
+6. 6th_RegressPC
+<br>&emsp; ```Test whether the age effects and brain maturity prediction results exist after controlling for participant coefficient.```
+7. 7th_RegressNodalStrength
+<br>&emsp; ```Test whether the age effects and brain maturity prediction results exist after controlling for nodal strength.```
+8. 8th_Energy_AgeEffects_TargetMotor.R
 <br>&emsp; ```Age effects of control energy to reach the motor system activation.```
+8. 9th_Energy_AgeEffects_TargetFP_ControlFP.R
+<br>&emsp; ```Test whether the age effects still exist when the control set only included regions in fronto-parietal system.```
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
