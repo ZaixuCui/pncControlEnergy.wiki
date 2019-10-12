@@ -70,15 +70,9 @@ Individualized prediction of brain maturity using the pattern of whole-brain con
 <br>&emsp; ```Test whether the age effects exist for a range of different FP activation target states.```
 4. 4th_RegressModCon
 <br>&emsp; ```Test whether the age effects and brain maturity prediction results exist after controlling for modal controllability.```
-5. 5th_RegressModularity
-<br>&emsp; ```Test whether the age effects exist after controlling for modularity Q index.```
-6. 6th_RegressPC
-<br>&emsp; ```Test whether the age effects and brain maturity prediction results exist after controlling for participant coefficient.```
-7. 7th_RegressNodalStrength
-<br>&emsp; ```Test whether the age effects and brain maturity prediction results exist after controlling for nodal strength.```
-8. 8th_Energy_AgeEffects_TargetMotor.R
+5. 5th_Energy_AgeEffects_TargetMotor.R
 <br>&emsp; ```Age effects of control energy to reach the motor system activation.```
-8. 9th_Energy_AgeEffects_TargetFP_ControlFP.R
+6. 6th_Energy_AgeEffects_TargetFP_ControlFP.R
 <br>&emsp; ```Test whether the age effects still exist when the control set only included regions in fronto-parietal system.```
 
 ## Note:
