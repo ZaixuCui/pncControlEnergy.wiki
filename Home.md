@@ -28,8 +28,6 @@ Matlab codes to calculate the control energy. Fronto-parietal system activation,
    <br>&emsp; ```Compared to script 1, here we created initial state with noise added. The value of fronto-parietal regions is Gaussian with a mean value of 0 and a standard deviation of 0.1. We repeated 100 times.```
 5. EnergyCal_All0Ini_TargetFPRandNoise.m
    <br>&emsp; ```Compared to script 1, here we created target state with noise added. The value of fronto-parietal regions is Gaussian with a mean value of 1 and a standard deviation of 0.1. We repeated 100 times.```
-6. EnergyCal_All0Ini_TargetFP_ControlFP.m
-   <br>&emsp; ```Compared to script 1, here the control set only included regions in fronto-parietal system.```
 
 ### 5th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
