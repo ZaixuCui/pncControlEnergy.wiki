@@ -13,7 +13,7 @@ Selecting our sample (i.e., 946 subjects).
 Copying probabilistic matrices and removing the 192th region (i.e., lateraloccipital_2_L) from the matrix for all 946 subjects, resulting in a 232*232 matrix for each subject. We removed this region because it was missing in 18 subjects' brain parcellation map. 
 
 ### 3th_BehaviorExtract.m 
-<br>&emsp; ```We extracted the demographics, total brain volume, head motion during diffusion scanning and executive function performance.``` 
+```We extracted the demographics, total brain volume, head motion during diffusion scanning and executive function performance.``` 
 
 ### 4rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. Fronto-parietal system activation, which was specified a priori (Yeo et al., 2011, J Neurophysioi), was used as all subjects' target state. Connection probabilistic matrices based on FSL's probabilistic tractography were used, which allowed us to model up to two crossing fibers per voxel compared to tensor-based deterministic approaches (Behrens et al., Nature Neuroscience, 2003; Behrens et al., NeuroImage, 2007; Graham et al., NeuroImage, 2018; Gong et al., Cerebral Cortex, 2009). 
