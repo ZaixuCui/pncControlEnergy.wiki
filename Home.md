@@ -44,7 +44,23 @@ Extracting the regional nodal connectivity strength and total network strength o
 2. Cognition effects of control energy to activate fronto-parietal system. We controlled for the age here. 
 <br>&emsp; ```We expect subjects with better executive function performance need less control energy to activate fronto-parietal system. ```
 
-### 8th_PredictAge
+### 8th_MediationAnalysis
+Having identified a significant relationship between control energy in the bilateral middle cingulate cortex and both age and executive function, we conducted mediation analyses to investigate the extent to which control energy accounted for the association between age and executive function.
+
+### 9th_AgeEffects_Validation
+#### Controlling for confounding factors
+1. 1st_Energy_Effects_NullNetworks.R 
+<br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
+2. 2nd_Energy_Effects_InitialRandNoise.R
+<br>&emsp; ```Test whether the age effects exist for a range of different initial baseline states.```
+3. 3rd_Energy_Effects_TargetRandNoise.R
+<br>&emsp; ```Test whether the age effects exist for a range of different FP activation target states.```
+4. 4th_RegressModCon
+<br>&emsp; ```Test whether the age effects results exist after controlling for modal controllability.```
+5. 5th_Energy_AgeEffects_TargetMotor.R
+<br>&emsp; ```Age effects of control energy to reach the motor system activation.```
+
+### 10th_PredictAge
 Individualized prediction of brain maturity using the pattern of whole-brain control energy.
 1. 1st_EnergyAgeCognition_SaveMat.R:
 <br>&emsp; ```Extracting energy, demographics, and total network strength, etc. for prediction analysis.```
@@ -59,27 +75,6 @@ Individualized prediction of brain maturity using the pattern of whole-brain con
 <br>&emsp; ```Validate the prediction using random split half, which was repeated 100 times and then averaged.```
 6. 7th_Prediction_Specificity_Sig_RandomCV.m
 <br>&emsp; ```Calculating the correlation and MAE between actual and predicted scores for Random CV.```
-
-### 9th_AgeEffectsPrediction_Validation
-#### Controlling for confounding factors
-1. 1st_Energy_Effects_NullNetworks.R 
-<br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
-2. 2nd_Energy_Effects_InitialRandNoise.R
-<br>&emsp; ```Test whether the age effects exist for a range of different initial baseline states.```
-3. 3rd_Energy_Effects_TargetRandNoise.R
-<br>&emsp; ```Test whether the age effects exist for a range of different FP activation target states.```
-4. 4th_RegressModCon
-<br>&emsp; ```Test whether the age effects results exist after controlling for modal controllability.```
-5. 5th_RegressNetworkModularity
-<br>&emsp; ```Test whether the results exist after controlling for network modularity.```
-6. 6th_RegressPC
-<br>&emsp; ```Test whether the results exist after controlling for participation coefficient.```
-7. 7th_RegressNodalStrength
-<br>&emsp; ```Test whether the results exist after controlling for nodal strength.```
-8. 8th_Energy_AgeEffects_TargetMotor.R
-<br>&emsp; ```Age effects of control energy to reach the motor system activation.```
-9. 9th_Energy_AgeEffects_TargetFP_ControlFP.R
-<br>&emsp; ```Test whether the age effects still exist when the control set only included regions in fronto-parietal system.```
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
