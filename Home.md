@@ -19,7 +19,6 @@ Matlab codes to calculate the control energy. Fronto-parietal system activation,
 
 ### 5th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
-<br>&emsp; ```We hypothesized that the real brain network need less energy compared to the null network, because of the optimised topological structure.```
 
 ### 6th_NetworkStrength.m
 Extracting the regional nodal connectivity strength and total network strength of the probabilistic network.
